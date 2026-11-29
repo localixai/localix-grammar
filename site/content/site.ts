@@ -34,6 +34,7 @@ const site: SiteConfig = {
     action: { label: 'Add to Chrome', href: STORE },
   },
   maker: { label: 'Localix Lab', href: 'https://localix.ai' },
+  support: { label: 'Buy us a coffee', href: 'https://buymeacoffee.com/localix' },
   footer: {
     note: 'Localix Grammar is MIT-licensed and open source.',
     links: [
