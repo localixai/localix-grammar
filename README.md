@@ -25,6 +25,7 @@
   <img src="https://img.shields.io/badge/Chrome-Manifest%20V3-black?logo=googlechrome&logoColor=white" alt="Chrome Manifest V3">
   <img src="https://img.shields.io/badge/TypeScript-black?logo=typescript&logoColor=white" alt="Written in TypeScript">
   <img src="https://img.shields.io/badge/built%20and%20reviewed%20with-Claude%20Fable%205.2-black" alt="Built and reviewed with Claude Fable 5.2">
+  <a href="https://buymeacoffee.com/localix"><img src="https://img.shields.io/badge/Buy%20us%20a%20coffee-black?logo=buymeacoffee&logoColor=white" alt="Buy us a coffee"></a>
 </p>
 
 <p align="center">
@@ -104,6 +105,10 @@ npm run zip                                  # the archive for the Chrome Web St
 The screenshots are captured from the production build by [scripts/capture-screenshots.mjs](scripts/capture-screenshots.mjs), with fixed model responses, so they contain no account data. `npm run hooks` turns on a pre-commit hook that refreshes them when a commit changes the interface.
 
 [User guide](docs/user-guide.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+## Support
+
+Localix Grammar is free and made by a small lab without investors. If it saves you time, you can [buy us a coffee](https://buymeacoffee.com/localix).
 
 ## License
 
