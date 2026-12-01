@@ -23,8 +23,9 @@ jobs:
       - run: npm run test:coverage
 
   browser:
-    # Playwright's browsers want their system libraries: the runners with full sudo (and Docker).
-    runs-on: ${{ github.event.pull_request.head.repo.fork && 'ubuntu-latest' || fromJSON('["self-hosted", "docker"]') }}
+    # On the lab's docker runners the TinyMCE-style frame test fails every time (the trigger never
+    # appears in the frame); on GitHub's runner it passes. Stays here until that is understood.
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-node@v6
