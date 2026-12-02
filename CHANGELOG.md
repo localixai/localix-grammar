@@ -25,7 +25,7 @@ All notable changes to Localix Grammar are documented here.
   and can be retried when it fails.
 - Automatic checks no longer open the panel over the text being typed, a dismissed result stays
   dismissed, and a whole-text replacement that would delete a blank line is refused.
-- Updated every dependency, including `@openrouter/sdk` 1.5.85, ESLint 10, Vite 8 and Vitest 5.
+- Updated every dependency, including `@openrouter/sdk` 1.5.126, ESLint 10, Vite 8 and Vitest 5.
 - Added `npm run screenshots`: README and store images captured from the production build, and an
   optional pre-commit hook (`npm run hooks`) that refreshes them when the interface changes.
 - Removed forced `tool_choice` because some tool-capable OpenRouter endpoints reject it; one strict
