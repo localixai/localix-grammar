@@ -183,6 +183,12 @@ h1 {
   font-size: 11px;
 }
 
+/* The header's two quiet buttons: the lab's tip page, then the theme. */
+.topbar-actions {
+  display: flex;
+  gap: 6px;
+}
+
 .icon-button {
   width: 34px;
   height: 34px;

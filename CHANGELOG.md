@@ -107,6 +107,7 @@ All notable changes to Localix Grammar are documented here.
 
 ### Interface
 
+- A cup beside the theme button in the popup's header opens the lab's page to buy us a coffee.
 - Flattened the popup into quieter, divider-led sections and added a progressively disclosed API
   key form with show/hide control and accessible validation states.
 - Rebuilt the popup and in-page overlay with Localix design tokens, bundled Inter in the popup,

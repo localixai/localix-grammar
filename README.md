@@ -110,6 +110,10 @@ The screenshots are captured from the production build by [scripts/capture-scree
 
 Localix Grammar is free and made by a small lab without investors. If it saves you time, you can [buy us a coffee](https://buymeacoffee.com/localix).
 
+## Contributing
+
+Start with [CONTRIBUTING.md](CONTRIBUTING.md) and [AGENTS.md](AGENTS.md).
+
 ## License
 
 [MIT](LICENSE)
