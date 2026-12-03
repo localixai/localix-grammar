@@ -2,7 +2,7 @@
 
 The landing page and the docs of Localix Grammar, served at <https://grammar.localix.ai>, as a
 folder of the product's repository. It was made from the
-[llx-sitekit](https://github.com/rsaryev/llx-sitekit) template (its commit `6d1d483`) and keeps the
+llx-sitekit template (its commit `6d1d483`) and keeps the
 template's layout, so [AGENTS.md](AGENTS.md) here holds for every change in this folder.
 
 ```sh
