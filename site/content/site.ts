@@ -12,7 +12,7 @@ const site: SiteConfig = {
   name: 'Localix Grammar',
   title: 'Localix Grammar: a precise, privacy-aware proofreader for Chrome',
   description: DESCRIPTION,
-  url: 'https://grammar.localix.ai',
+  url: 'https://localix.ai/grammar',
   github: GITHUB,
   // The site is a folder of the product's repository, not a repository of its own.
   sourceDir: 'site',
@@ -26,6 +26,7 @@ const site: SiteConfig = {
     alt: 'Localix Grammar, a precise, privacy-aware proofreader for Chrome: a draft in a web editor with the Localix Grammar panel beside it, its corrections as tracked changes',
   },
   bar: {
+    brand: { parent: { label: 'Localix', href: 'https://localix.ai' }, label: 'Grammar' },
     links: [
       { label: 'Docs', href: '/docs' },
       { label: 'Privacy', href: '/docs/privacy' },
@@ -43,6 +44,22 @@ const site: SiteConfig = {
       { label: 'GitHub', href: GITHUB },
       { label: 'Changelog', href: `${GITHUB}/blob/main/CHANGELOG.md` },
     ],
+    ecosystem: {
+      label: 'Localix Lab',
+      links: [
+        { label: 'All projects', href: 'https://localix.ai' },
+        { label: 'Code', href: 'https://localix.ai/code' },
+        { label: 'CLI', href: 'https://localix.ai/cli' },
+        { label: 'Twin', href: 'https://localix.ai/twin' },
+        { label: 'Plugins', href: 'https://localix.ai/plugins' },
+        { label: 'flowdown', href: 'https://localix.ai/flowdown' },
+        { label: 'flowschema', href: 'https://localix.ai/flowschema' },
+        { label: 'flowapi', href: 'https://localix.ai/flowapi' },
+        { label: 'Grammar', href: 'https://localix.ai/grammar' },
+        { label: 'Privacy', href: 'https://localix.ai/privacy' },
+        { label: 'X', href: 'https://x.com/localixai' },
+      ],
+    },
   },
   jsonLd: {
     '@type': 'SoftwareApplication',

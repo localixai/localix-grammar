@@ -1,6 +1,6 @@
 import { Film } from '@/features/film';
 import { InstallCommand } from '@/features/install-command';
-import { LANDING, SITE } from '@/shared/config';
+import { LANDING, SITE, onSite } from '@/shared/config';
 import { rich } from '@/shared/lib/rich';
 import { Action, Picture } from '@/shared/ui';
 import './Hero.css';
@@ -28,7 +28,7 @@ export function Hero() {
         {links?.length ? (
           <p className="hero-links">
             {links.map((link, at) => (
-              <Action key={link.href} href={link.href} filled={at === 0}>
+              <Action key={link.href} href={onSite(link.href)} filled={at === 0}>
                 {link.label}
               </Action>
             ))}
@@ -36,16 +36,16 @@ export function Hero() {
         ) : (
           <InstallCommand tabs={SITE.install} />
         )}
-        <p className="hero-under">{rich(under)}</p>
+        {under && <p className="hero-under">{rich(under)}</p>}
       </div>
       {shot ? (
         <figure className="hero-demo hero-shot">
-          <Picture {...shot} eager />
+          <Picture {...shot} src={onSite(shot.src)} dark={shot.dark ? onSite(shot.dark) : undefined} eager />
         </figure>
       ) : (
         film && (
           <figure className="hero-demo">
-            <Film src={film.src} label={film.label} />
+            <Film src={onSite(film.src)} label={film.label} />
           </figure>
         )
       )}

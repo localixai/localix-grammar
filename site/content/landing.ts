@@ -111,6 +111,15 @@ const landing: LandingContent = {
     cards: CARDS,
   },
   docs: { title: 'Documentation' },
+  related: {
+    title: 'Part of Localix Lab',
+    aside: 'More open-source tools from the lab',
+    items: [
+      { name: 'Localix Code', text: 'Run Claude Code and Codex on your computers and continue from any device.', href: 'https://localix.ai/code' },
+      { name: 'Localix CLI', text: 'Lightweight coding agent for your terminal, editor and CI.', href: 'https://localix.ai/cli' },
+      { name: 'Localix Lab', text: 'Browse every open-source tool, plugin and library we build.', href: 'https://localix.ai' },
+    ],
+  },
   closing: {
     title: 'Install it',
     aside: 'Free · MIT license',
